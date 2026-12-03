@@ -1,0 +1,25 @@
+# Python virtualenv (3.18 GB - must never be committed)
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temp files
+.tmp/
+*.tmp
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Editor settings (machine specific)
+.vscode/
+
+# Course materials (not part of the code)
+mmexport*
+*课题征集信息*
+
+# Other scripts (not submitted yet)
+check_gpu.py
+step1_cpu.py
