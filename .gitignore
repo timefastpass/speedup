@@ -1,25 +1,28 @@
-# Python virtualenv (3.18 GB - must never be committed)
+# ========== Python 虚拟环境（3 GB，绝不能提交）==========
 .venv/
 
-# Python cache
+# ========== Python 缓存 ==========
 __pycache__/
 *.py[cod]
 
-# Temp files
-.tmp/
-*.tmp
+# ========== 实验产物（可随时重跑生成，不入库）==========
+results*.csv
+*.png
+# 若想把结果图也纳入版本管理，把上面这行 *.png 删掉即可
 
-# Windows system files
+# ========== 编辑器与系统文件 ==========
+.vscode/
 desktop.ini
 Thumbs.db
 
-# Editor settings (machine specific)
-.vscode/
+# ========== 临时文件 ==========
+.tmp/
+*.tmp
 
-# Course materials (not part of the code)
+# ========== 课程原始材料（题目截图与生成的 docx）==========
+题目/
 mmexport*
-*课题征集信息*
 
-# Other scripts (not submitted yet)
+# ========== 尚未就绪的脚本 ==========
 check_gpu.py
-step1_cpu.py
+step3.py
